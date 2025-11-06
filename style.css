@@ -1,0 +1,86 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+  }
+  
+  h2 {
+    text-align: center;
+  }
+  
+  /* Завдання 1 */
+  .fruit-list {
+    background-color: #f8b7c3;
+    padding: 30px;
+    margin: 50px auto;
+    list-style-position: inside;
+    width: 450px;
+    border-radius: 8px;
+  }
+  
+  .fruit-list li {
+    position: relative;
+    margin: 15px 0;
+    background-color: #c56473;
+    padding: 10px 15px;
+    color: white;
+    overflow: hidden;
+    border-radius: 4px;
+  }
+  
+  .fruit-list li span {
+    position: relative;
+    z-index: 2;
+    background-color: #7b2c3d;
+    padding: 6px 12px;
+    display: inline-block;
+    border-radius: 3px;
+  }
+  
+  .fruit-list li::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #c56473;
+    z-index: 1;
+  }
+  
+  /* Завдання 2 */
+  .todo-list {
+    width: 450px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f2f2f2;
+    border-radius: 5px;
+    list-style: none;
+  }
+  
+  .todo-list li {
+    display: flex;
+    align-items: center;
+    margin: 8px 0;
+    padding: 10px 15px;
+    font-size: 18px;
+    border-radius: 3px;
+  }
+  
+  .todo-list li:nth-child(odd) {
+    background-color: #c2e0f5;
+  }
+  
+  .todo-list li:nth-child(even) {
+    background-color: #a8d1ee;
+  }
+  
+  .todo-list li.done {
+    background-color: #dcdcdc;
+    text-decoration: line-through;
+  }
+  
+  .todo-list input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+  }
+  
